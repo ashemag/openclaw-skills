@@ -1,4 +1,8 @@
-# `episode-to-instagram`
+# `openclaw-skills`
+
+First public OpenClaw skill in this repository:
+
+- `episode-to-instagram`
 
 OpenClaw skill for turning a long-form video episode into Instagram-ready outputs:
 
